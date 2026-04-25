@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLOSS — Privacy Policy</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0a0a0f;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 60px 24px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 48px;
+  }
+  .logo-circle {
+    width: 40px; height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; font-weight: 900; color: black;
+  }
+  .logo-text {
+    font-size: 22px; font-weight: 900;
+    color: white; letter-spacing: 0.5px;
+  }
+  h1 {
+    font-size: 32px; font-weight: 800;
+    color: white; margin-bottom: 8px;
+  }
+  .subtitle {
+    color: rgba(255,255,255,0.4);
+    font-size: 14px;
+    margin-bottom: 48px;
+  }
+  h2 {
+    font-size: 17px; font-weight: 700;
+    color: white;
+    margin: 36px 0 12px;
+  }
+  p { color: rgba(255,255,255,0.65); margin-bottom: 12px; }
+  ul {
+    color: rgba(255,255,255,0.65);
+    padding-left: 20px;
+    margin-bottom: 12px;
+  }
+  ul li { margin-bottom: 6px; }
+  .card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+  .card p { margin: 0; }
+  .highlight { color: rgba(255,255,255,0.9); font-weight: 600; }
+  .tag {
+    display: inline-block;
+    background: rgba(0,255,128,0.1);
+    border: 1px solid rgba(0,255,128,0.2);
+    color: #00ff80;
+    font-size: 11px; font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-right: 6px;
+  }
+  .tag.orange {
+    background: rgba(255,165,0,0.1);
+    border-color: rgba(255,165,0,0.2);
+    color: orange;
+  }
+  a { color: rgba(255,255,255,0.5); }
+  footer {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.07);
+    color: rgba(255,255,255,0.25);
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="logo">
+    <div class="logo-circle">G</div>
+    <span class="logo-text">GLOSS</span>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Effective date: April 24, 2026 &nbsp;·&nbsp; Last updated: April 24, 2026</p>
+
+  <div class="card">
+    <p><span class="highlight">The short version:</span> GLOSS processes everything on your device. We do not sell your data, do not collect personal information, and do not share anything with third parties. The only data that ever leaves your device is anonymous and cryptographically hashed.</p>
+  </div>
+
+  <h2>1. What GLOSS Does</h2>
+  <p>GLOSS is a macOS security application that protects you from AI-powered threats including clipboard hijacking, crypto address substitution, seed phrase exposure, phishing, and homoglyph attacks. All analysis runs locally on your device using Apple's Neural Engine and Secure Enclave.</p>
+
+  <h2>2. Data Processed On Your Device</h2>
+  <p>The following data is processed <span class="highlight">locally only</span> and never leaves your device:</p>
+  <ul>
+    <li><span class="tag">LOCAL</span> Clipboard contents — scanned in real time for threats, never stored or transmitted</li>
+    <li><span class="tag">LOCAL</span> Browser URLs — checked against known phishing patterns</li>
+    <li><span class="tag">LOCAL</span> App activity — monitors which applications are in use to activate relevant protections</li>
+    <li><span class="tag">LOCAL</span> Vault secrets — encrypted with AES-256-GCM, keys stored in Secure Enclave, never leave your device</li>
+  </ul>
+
+  <h2>3. Data Sent to Our Servers</h2>
+  <p>GLOSS participates in an optional federated threat intelligence network. Only the following anonymous data is transmitted:</p>
+  <ul>
+    <li><span class="tag orange">ANONYMOUS</span> A random device UUID — generated on first launch, contains no personal information</li>
+    <li><span class="tag orange">ANONYMOUS</span> Cryptographic hashes of detected threat patterns (SHA-256) — the original content is never transmitted</li>
+    <li><span class="tag orange">ANONYMOUS</span> App version and platform (macOS)</li>
+  </ul>
+  <p>This data is used solely to improve threat detection for all users. It cannot be linked back to you or your device.</p>
+
+  <h2>4. Subscriptions and Payments</h2>
+  <p>Subscriptions purchased through the App Store are managed entirely by Apple. GLOSS never receives or stores your payment information.</p>
+  <p>Subscriptions purchased via activation code (crypto payments on our website) are validated through our server using only your anonymous device UUID. No personal or financial information is stored.</p>
+
+  <h2>5. Vault — Secure Storage</h2>
+  <p>Secrets stored in the GLOSS Vault (API keys, seed phrases, passwords) are:</p>
+  <ul>
+    <li>Encrypted with AES-256-GCM before being written to disk</li>
+    <li>Protected by a key stored in the Apple Secure Enclave</li>
+    <li>Never uploaded to any server</li>
+    <li>Never included in iCloud backups</li>
+  </ul>
+
+  <h2>6. Data Retention</h2>
+  <p>Threat history is stored locally on your device and can be deleted at any time from the app. Anonymous telemetry data on our servers is retained for 90 days and then automatically deleted.</p>
+
+  <h2>7. Third-Party Services</h2>
+  <p>GLOSS uses Supabase for anonymous telemetry storage. Supabase is GDPR-compliant. No other third-party analytics, advertising, or tracking services are used.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>GLOSS is not directed at children under 13. We do not knowingly collect any information from children.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. The effective date at the top of this page will reflect the latest revision. Continued use of the app after changes constitutes acceptance.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about this Privacy Policy? Contact us at: <a href="mailto:support@gloss.app">support@gloss.app</a></p>
+
+  <footer>
+    <p>© 2026 GLOSS Security. All rights reserved.</p>
+    <p style="margin-top:6px">On-device AI · Neural Engine · Secure Enclave · Zero personal data</p>
+  </footer>
+
+</div>
+</body>
+</html>
